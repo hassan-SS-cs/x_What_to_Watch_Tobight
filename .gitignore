@@ -1,0 +1,6 @@
+# the dataset is downloaded by the program (too big for GitHub)
+data/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

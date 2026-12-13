@@ -1,0 +1,184 @@
+{
+  "machine": {
+    "python": "3.13.17",
+    "os": "Windows-11",
+    "processor": "AMD64 Family 25 Model 97 Stepping 2, AuthenticAMD",
+    "logical_cpus": 12,
+    "gil_enabled": true
+  },
+  "dataset": {
+    "users": 200948,
+    "ratings": 32000204,
+    "movies": 87585
+  },
+  "profile": {
+    "Toy Story (1995)": 5,
+    "Shrek (2001)": 5,
+    "Finding Nemo (2003)": 5,
+    "Up (2009)": 4.5,
+    "Lion King, The (1994)": 4.5,
+    "Matrix, The (1999)": 4
+  },
+  "pool_start_s": 0.424749900000279,
+  "repeats": 5,
+  "results": {
+    "Serial": {
+      "time_s": 2.3707215999993423,
+      "all_times_s": [
+        2.3707215999993423,
+        2.299307100000078,
+        2.355617600000187,
+        2.4994096999998874,
+        2.4064369999996416
+      ],
+      "workers": 1,
+      "same_as_serial": true,
+      "speedup": 1.0
+    },
+    "Threads": {
+      "time_s": 2.489429999999629,
+      "all_times_s": [
+        2.5840787999995882,
+        2.5002463999999236,
+        2.489429999999629,
+        2.4789017000002787,
+        2.4444296000001486
+      ],
+      "workers": 12,
+      "same_as_serial": true,
+      "speedup": 0.952315027938
+    },
+    "Parallel": {
+      "time_s": 0.4597425000001749,
+      "all_times_s": [
+        0.47631639999963227,
+        0.4331034999995609,
+        0.4526605000000927,
+        0.4597425000001749,
+        0.5011447000006228
+      ],
+      "workers": 12,
+      "same_as_serial": true,
+      "speedup": 5.156629200037935
+    }
+  },
+  "scaling": {
+    "workers": [
+      1,
+      2,
+      4,
+      6,
+      8,
+      12
+    ],
+    "Threads": [
+      2.352589600000101,
+      2.5498911000004227,
+      2.4594944000000396,
+      2.553764499999488,
+      2.4874570000001768,
+      2.5282430999995995
+    ],
+    "Parallel": [
+      2.57709530000011,
+      1.4063766999997824,
+      0.7572088999995685,
+      0.5781647000003431,
+      0.48976330000004964,
+      0.4215204000001904
+    ]
+  },
+  "top_recommendations": [
+    {
+      "title": "Monsters, Inc. (2001)",
+      "match": 1.0,
+      "liked_by": 18,
+      "rated_by": 28
+    },
+    {
+      "title": "Toy Story 2 (1999)",
+      "match": 0.494,
+      "liked_by": 11,
+      "rated_by": 17
+    },
+    {
+      "title": "WALL·E (2008)",
+      "match": 0.487,
+      "liked_by": 9,
+      "rated_by": 10
+    },
+    {
+      "title": "Shawshank Redemption, The (1994)",
+      "match": 0.322,
+      "liked_by": 10,
+      "rated_by": 15
+    },
+    {
+      "title": "Chicken Run (2000)",
+      "match": 0.268,
+      "liked_by": 3,
+      "rated_by": 5
+    },
+    {
+      "title": "Toy Story 3 (2010)",
+      "match": 0.249,
+      "liked_by": 6,
+      "rated_by": 9
+    },
+    {
+      "title": "Bug's Life, A (1998)",
+      "match": 0.231,
+      "liked_by": 5,
+      "rated_by": 6
+    },
+    {
+      "title": "Silence of the Lambs, The (1991)",
+      "match": 0.23,
+      "liked_by": 7,
+      "rated_by": 8
+    },
+    {
+      "title": "Ratatouille (2007)",
+      "match": 0.223,
+      "liked_by": 4,
+      "rated_by": 9
+    },
+    {
+      "title": "Aladdin (1992)",
+      "match": 0.208,
+      "liked_by": 11,
+      "rated_by": 16
+    },
+    {
+      "title": "Inside Out (2015)",
+      "match": 0.202,
+      "liked_by": 2,
+      "rated_by": 7
+    },
+    {
+      "title": "Dark Knight, The (2008)",
+      "match": 0.201,
+      "liked_by": 6,
+      "rated_by": 9
+    },
+    {
+      "title": "American Beauty (1999)",
+      "match": 0.192,
+      "liked_by": 4,
+      "rated_by": 6
+    },
+    {
+      "title": "American Pie (1999)",
+      "match": 0.187,
+      "liked_by": 3,
+      "rated_by": 3
+    },
+    {
+      "title": "Lord of the Rings: The Return of the King, The (2003)",
+      "match": 0.187,
+      "liked_by": 12,
+      "rated_by": 20
+    }
+  ],
+  "created": "2026-12-13 13:19"
+}
